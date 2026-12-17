@@ -16,7 +16,7 @@ class User:
         return self.__email
     
     def is_adult(self) -> bool:
-        return self.__age >= 18
+        return self.__age >= 18 
     
     def get_user_info(self) -> str:
         return f"This is {self.name} and my age is {self.__age}"

@@ -9,7 +9,7 @@ class UserValidator:
             print("'@' must be in eamil")
             return False
         
-        if not user.name or user.name.startsWith(" "):
+        if not user.name or user.name.startswith(" "):
             print("Name cannot be empty or start with a space")
             return False
         return True
